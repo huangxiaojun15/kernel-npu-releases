@@ -4,7 +4,7 @@
       "schema_version": 1,
       "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-950",
       "dockerfile": "docker/npu.Dockerfile",
-      "generated_at": "2026-12-02T16:06:43.700069+00:00",
+      "generated_at": "2026-12-03T20:36:43.173320+00:00",
       "build_args": {
         "CANN_VERSION": "9.1.0",
         "DEVICE_TYPE": "950",
@@ -67,7 +67,7 @@
       "schema_version": 1,
       "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-a3",
       "dockerfile": "docker/npu.Dockerfile",
-      "generated_at": "2026-12-02T16:03:54.567886+00:00",
+      "generated_at": "2026-12-03T20:32:28.001706+00:00",
       "build_args": {
         "CANN_VERSION": "9.1.0",
         "DEVICE_TYPE": "a3",
