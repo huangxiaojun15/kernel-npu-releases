@@ -2,12 +2,12 @@
   "manifests": [
     {
       "schema_version": 1,
-      "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-a3",
+      "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-950",
       "dockerfile": "docker/npu.Dockerfile",
-      "generated_at": "2026-12-11T10:09:50.712241+00:00",
+      "generated_at": "2026-12-12T10:32:19.309453+00:00",
       "build_args": {
         "CANN_VERSION": "9.1.0",
-        "DEVICE_TYPE": "a3",
+        "DEVICE_TYPE": "950",
         "OS": "ubuntu22.04",
         "PYTHON_VERSION": "py3.12",
         "arch": "",
@@ -65,12 +65,12 @@
     },
     {
       "schema_version": 1,
-      "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-950",
+      "image": "swr.cn-southwest-2.myhuaweicloud.com/base_image/dockerhub/lmsysorg/sglang:main-cann9.1.0-a3",
       "dockerfile": "docker/npu.Dockerfile",
-      "generated_at": "2026-12-11T10:09:19.312525+00:00",
+      "generated_at": "2026-12-12T10:31:29.579571+00:00",
       "build_args": {
         "CANN_VERSION": "9.1.0",
-        "DEVICE_TYPE": "950",
+        "DEVICE_TYPE": "a3",
         "OS": "ubuntu22.04",
         "PYTHON_VERSION": "py3.12",
         "arch": "",
